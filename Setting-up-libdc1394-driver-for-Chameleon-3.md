@@ -7,7 +7,7 @@ Download from [SoureForge](https://sourceforge.net/projects/libdc1394/)
 run:  
 `./ configure`
 Make sure it has IIDC-over-USB support. If not, check libusb-1.0  
-`Make`  
+`make`  
 `Sudo make install`  
 
 ### Test libdc1394
