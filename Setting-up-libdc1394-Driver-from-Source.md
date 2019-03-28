@@ -26,7 +26,7 @@ If this works, add yourself to the `video` group:
 Set the udev rules:  
 `sudo gedit /etc/udev/rules.d/10-ptgrey.rules`  
 `# Make Point Grey Chameleon 3 accessible to video group`  
-`SUBSYSTEM=="usb", ATTR{idVendor}=="1e10", ATTR{idProduct}=="3300", GROUP:="video"`  
+`SUBSYSTEM=="usb", ATTR{idVendor}=="1e10", ATTR{idProduct}=="3300", GROUP:="video"` (ids can be found in from `lsusb`)  
 reload udev rules:  
 `sudo udevadm control --reload`  
 Then log out / back in and unplug / plug in the camera
