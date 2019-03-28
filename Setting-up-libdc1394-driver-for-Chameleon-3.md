@@ -1,18 +1,18 @@
 ## Setup on Ubuntu 16.04
 ### Install libusb-1.0
-`Sudo apt-get install libusb-1.0`
+`sudo apt-get install libusb-1.0`
 
 ### Install libdc1394
 Download from [SoureForge](https://sourceforge.net/projects/libdc1394/)  
 run:  
-`./ configure`
+`./configure`
 Make sure it has IIDC-over-USB support. If not, check libusb-1.0  
 `make`  
-`Sudo make install`  
+`sudo make install`  
 
 ### Test libdc1394
 test example code:  
-`Cd examples`  
+`cd examples`  
 `./helloworld`
 
 ## Possible Errors and Debug Help
