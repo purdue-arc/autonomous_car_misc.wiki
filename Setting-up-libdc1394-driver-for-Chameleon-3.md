@@ -21,7 +21,7 @@ test example code:
 ### Set debug variable
 setting the environment variable, `DC1394_DEBUG` to `1` may help in debugging  
 `export DC1394_DEBUG = 1`  
-## Admin privileges
+### Admin privileges
 Try with root priviledges by running `sudo ./helloworld`
 If this works, add yourself to the `video` group:  
 `sudo adduser james video`  
