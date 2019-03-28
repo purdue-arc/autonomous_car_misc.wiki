@@ -1,6 +1,4 @@
 ## Setup on Ubuntu 16.04
-
-Steps:
 ### Install libusb-1.0
 `Sudo apt-get install libusb-1.0`
 
