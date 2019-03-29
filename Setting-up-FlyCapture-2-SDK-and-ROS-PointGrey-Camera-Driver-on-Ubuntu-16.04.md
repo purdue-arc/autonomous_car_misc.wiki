@@ -16,7 +16,7 @@ You should see a small window with a color image of the camera's view pop up
 
 ## Debug Tips
 ### Missing Packages
-If it fails to install, it will list the missing packages, so go ahead and install them:
+If it fails to install, it will list the missing packages, so go ahead and install them:  
 (example from my pc):  
 `sudo apt-get install libgtkmm-2.4-1v5 libglademm-2.4-1v5`  
 `sudo apt-get install libgtkmm-2.4-dev libglademm-2.4-dev libgtkglextmm-x11-1.2-dev`  
