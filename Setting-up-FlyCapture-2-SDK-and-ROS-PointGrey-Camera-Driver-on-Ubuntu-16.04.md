@@ -7,7 +7,6 @@ If it asks about setting udev rules, you can skip if you previously set them whi
 ### Test SDK
 run the sdk with `flycap`  
 It should open a window and list the attached cameras
-## Install
 ### Install ROS PointGrey Camera Driver
 `sudo apt-get install ros-kinetic-pointgrey-camera-driver`  
 ### Test ROS Package
