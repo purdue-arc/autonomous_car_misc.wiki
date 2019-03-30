@@ -17,3 +17,6 @@ Download Coriander from [SourceForge](https://sourceforge.net/projects/coriander
 ### Configure error on new systems
 `configure: error: cannot guess build type; you must specify one`  
 Go to the two web addresses specified and download the config files. Rename them as config.guess and config.sub. Re-run the `./configure` command continue with the install.
+
+### USB Transport error
+check your cables
