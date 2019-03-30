@@ -5,6 +5,7 @@
 `sudo apt-get install ftplib-dev` (needed to have ftp server support)  
 `sudo apt-get install  libxv-dev` (more info needed)  
 `sudo apt-get install libtiff5-dev` (needed to export TIFF images)  
+`sudo apt install libcanberra-gtk-module` (needed on Jetson)  
 
 ### Install Coriander
 Download Coriander from [SourceForge](https://sourceforge.net/projects/coriander/)  
