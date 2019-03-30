@@ -3,7 +3,7 @@
 `sudo apt-get install libusb-1.0`
 
 ### Install libdc1394
-Download from [SoureForge](https://sourceforge.net/projects/libdc1394/)  
+Download from [SourceForge](https://sourceforge.net/projects/libdc1394/)  
 run:  
 `./configure`
 Make sure it has IIDC-over-USB support. If not, check libusb-1.0  
