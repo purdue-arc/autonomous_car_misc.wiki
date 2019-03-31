@@ -14,7 +14,7 @@ Attempt to ping the LIDAR with `ping 192.168.0.10`
 ### Install ROS packages
 `sudo apt-get install ros-melodic-urg-node`  
 ### Test ROS packages
-start the required nodes
+start the required nodes:  
 `roscore`  
 `rosrun urg_node urg_node _ip_addres:=192.168.0.10`  
 `rosrun rviz rviz`  
