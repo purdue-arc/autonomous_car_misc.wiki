@@ -8,6 +8,8 @@ https://github.com/ethz-asl/kalibr/wiki/installation
 `sudo apt-get install python-igraph`  
 `sudo apt-get install python-imageio`  
 
+`kalibr_calibrate_cameras --bag calib_1__2019-04-21-22-30-07.bag --topics /stereo/left/image_raw /stereo/right/image_raw --models pinhole pinhole --target april_grid_small.yaml`  
+
 
 
 
