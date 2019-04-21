@@ -5,5 +5,7 @@
 https://github.com/ethz-asl/kalibr/wiki/installation  
 `sudo apt-get install libv4l-dev libblas-dev liblapack-dev`  
 `sudo apt-get install python-numpy python-scipy python-matplotlib`  
+`pip install python-igraph`  
+
 
 
